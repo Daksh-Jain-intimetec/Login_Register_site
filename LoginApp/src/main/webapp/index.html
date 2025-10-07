@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>System Login</h2>
+    <div id="message" class="message"></div>
+    <form id="LoginForm">
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" autocomplete="username" />
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" />
+
+      <div class="show-pass">
+        <input id="showPassword" type="checkbox" />
+        <label for="showPassword">Show Password</label>
+      </div>
+
+      <button id="loginBtn" type="submit">Login</button>
+      <button id="registerBtn" type="button">Sign Up</button>
+    </form>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

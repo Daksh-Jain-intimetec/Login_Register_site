@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Register</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Register</h2>
+    <div id="message" class="message"></div>
+
+    <form id="registerForm">
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" required />
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" required />
+
+      <label for="confirmPassword">Confirm Password</label>
+      <input id="confirmPassword" name="confirmPassword" type="password" required />
+
+      <div class="show-pass">
+        <input id="showPassword" type="checkbox" />
+        <label for="showPassword">Show Passwords</label>
+      </div>
+
+      <button id="registerBtn" type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="index.html">Login here</a></p>
+  </div>
+
+  <script src="js/register.js"></script>
+</body>
+</html>
